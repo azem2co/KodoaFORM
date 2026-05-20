@@ -372,8 +372,8 @@ h3,
   color: var(--text-dark);
 }
 .input-group input[type="text"] {
-    direction: rtl;
-    margin-bottom: 20px;
+  direction: rtl;
+  margin-bottom: 20px;
 }
 
 .input-row {
